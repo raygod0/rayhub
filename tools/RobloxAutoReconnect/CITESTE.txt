@@ -1,0 +1,18 @@
+ROBLOX AUTO-RECONNECT
+
+1. Dezarhiveaza si pune folderul RobloxAutoReconnect pe Desktop.
+2. Daca nu ai Python: instaleaza-l de pe python.org si bifeaza "Add python.exe to PATH".
+3. Deschide setari.txt cu Notepad:
+   - la PLACE_ID pune numarul jocului din link: roblox.com/games/NUMAR/...
+   - pentru private server, pune linkul la PRIVATE_LINK.
+4. Salveaza si da dublu-click pe Porneste.bat.
+
+Din acel moment ruleaza ascuns, mereu, si porneste singur cand intri in Windows.
+- Daca pica internetul: asteapta sa revina, apoi te baga inapoi in joc.
+- Daca esti deconectat (eroarea 277, kick, server oprit) sau Roblox se inchide/crapa: reintra.
+- Daca jocul ingheata 5 minute: il reporneste.
+
+Ce face se vede in autoreconnect.log (in acelasi folder).
+Daca schimbi setari.txt, ruleaza din nou Porneste.bat.
+Ca sa-l opresti (si sa nu mai porneasca cu Windows): dublu-click pe Opreste.bat.
+Atentie: cat timp ruleaza, daca inchizi Roblox de mana, il deschide la loc.

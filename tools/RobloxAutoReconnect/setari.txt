@@ -1,0 +1,14 @@
+# Setari Roblox AutoReconnect. Schimba valorile, salveaza, apoi ruleaza Porneste.bat.
+
+# Numarul jocului din link: roblox.com/games/NUMAR/...
+PLACE_ID=1234567890
+
+# Optional: linkul de private server (copiat din Roblox). Lasa gol daca nu ai.
+# Daca il completezi, are prioritate fata de PLACE_ID.
+PRIVATE_LINK=
+
+# Daca jocul nu mai raspunde atatea secunde, il reporneste (0 = oprit).
+FREEZE_TIMEOUT=300
+
+# Optional: Discord webhook ca sa primesti mesaj cand te reconecteaza.
+WEBHOOK=
